@@ -1,0 +1,6 @@
+{
+  "name": "DataForge Studio",
+  "description": "Offline analytics studio for dataset exploration, statistical summaries, interactive charts, and standalone HTML/CSV/JSON reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

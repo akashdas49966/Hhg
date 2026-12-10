@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">DataForge Studio</string>
+    <string name="nav_overview">Overview</string>
+    <string name="nav_stats">Statistics</string>
+    <string name="nav_explorer">Explorer</string>
+    <string name="nav_report">Report</string>
+    <string name="action_import">Import CSV/JSON</string>
+    <string name="action_export">Export</string>
+    <string name="action_toggle_theme">Toggle Light or Dark theme</string>
+    <string name="action_reset_sample">Reset Sample</string>
+    <string name="export_html">Export HTML Report</string>
+    <string name="export_csv">Export CSV</string>
+    <string name="export_json">Export JSON</string>
+    <string name="search_hint">Filter records...</string>
+    <string name="no_matching_rows">No records match your search</string>
+</resources>
